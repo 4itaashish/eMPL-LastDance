@@ -19,13 +19,13 @@ document.addEventListener("DOMContentLoaded", () => {
 // Season 5 team data - Group A
 const season5TeamsA = [
   { name: "AASHISH", mp: 1, w: 1, d: 0, l: 0, gf: 8, ga: 2, gd: 6, pts: 3 },
-  { name: "BINAYA", mp: 1, w: 0, d: 0, l: 1, gf: 3, ga: 6, gd: -3, pts: 0 },
-  { name: "SADIP", mp: 1, w: 1, d: 0, l: 0, gf: 6, ga: 3, gd: 3, pts: 3 },
-  { name: "ANJAN", mp: 1, w: 1, d: 0, l: 0, gf: 6, ga: 2, gd: 4, pts: 3 },
+  { name: "BINAYA", mp: 2, w: 1, d: 0, l: 1, gf: 9, ga: 9, gd: 0, pts: 3 },
+  { name: "SADIP", mp: 2, w: 1, d: 1, l: 0, gf: 10, ga: 7, gd: 3, pts: 4 },
+  { name: "ANJAN", mp: 2, w: 1, d: 0, l: 1, gf: 9, ga: 8, gd: 1, pts: 3 },
   { name: "PARU DAI", mp: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, gd: 0, pts: 0 },
   { name: "DEV", mp: 1, w: 0, d: 0, l: 1, gf: 2, ga: 6, gd: -4, pts: 0},
   { name: "PRADIP", mp: 1, w: 0, d: 0, l: 1, gf: 1, ga: 3, gd: -2, pts: 0},
-  { name: "ANISH", mp: 1, w: 1, d: 0, l: 0, gf: 3, ga: 1, gd: 2, pts: 3},
+  { name: "ANISH", mp: 2, w: 1, d: 1, l: 0, gf: 7, ga: 5, gd: 2, pts: 4},
   { name: "SUNIL", mp: 1, w: 0, d: 0, l: 1, gf: 2, ga: 8, gd: -6, pts: 0},
 ];
 
